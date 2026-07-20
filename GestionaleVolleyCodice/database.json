@@ -1,0 +1,91 @@
+{
+    "utenti": {
+        "1": {
+            "__classe__": "Amministratore",
+            "id": 1,
+            "nome": "Super",
+            "cognome": "Admin",
+            "email": "admin@volley.it",
+            "password": "password123",
+            "cf": "ADMN80A01H501Z",
+            "documentoIdentita": "N/D",
+            "liberatoriaPrivacy": "N/D",
+            "ruolo": "AMMINISTRATORE",
+            "statoAccount": "ATTIVO"
+        },
+        "2": {
+            "__classe__": "Atleta",
+            "id": 2,
+            "nome": "Andrea",
+            "cognome": "Schiacciatore",
+            "email": "andrea@volley.it",
+            "password": "password123",
+            "cf": "NDRSCH90B02A123Z",
+            "documentoIdentita": "N/D",
+            "liberatoriaPrivacy": "N/D",
+            "dataNascita": "2000-05-15",
+            "campionato": "Serie C",
+            "certificatoMedico": {
+                "dataEmissione": "2026-01-10",
+                "dataScadenza": "2027-01-10",
+                "file": "/docs/certificato_andrea.pdf",
+                "statoCertificato": "ATTESA"
+            },
+            "listaRate": [],
+            "datiTutore": null,
+            "ruolo": "ATLETA",
+            "statoAccount": "ATTIVO"
+        },
+        "3": {
+            "__classe__": "Allenatore",
+            "id": 3,
+            "nome": "Marco",
+            "cognome": "Coach",
+            "email": "coach@volley.it",
+            "password": "password123",
+            "cf": "MRCCH85C03B456Y",
+            "documentoIdentita": "N/D",
+            "liberatoriaPrivacy": "N/D",
+            "qualifica": "2° Grado",
+            "ruolo": "ALLENATORE",
+            "statoAccount": "ATTIVO"
+        },
+        "4": {
+            "__classe__": "Atleta",
+            "id": 4,
+            "nome": "Giulia",
+            "cognome": "Libero",
+            "email": "giulia@volley.it",
+            "password": "password123",
+            "cf": "GLALBR95C03B456X",
+            "documentoIdentita": "N/D",
+            "liberatoriaPrivacy": "N/D",
+            "dataNascita": "1995-10-20",
+            "campionato": "Serie C",
+            "certificatoMedico": {
+                "dataEmissione": "2023-01-10",
+                "dataScadenza": "2024-01-10",
+                "file": "/docs/certificato_giulia.pdf",
+                "statoCertificato": "VALIDATO"
+            },
+            "listaRate": [],
+            "datiTutore": null,
+            "ruolo": "ATLETA",
+            "statoAccount": "ATTIVO"
+        }
+    },
+    "eventi": {
+        "EV_0001": {
+            "id": "EV_0001",
+            "tipo": "Partita",
+            "data": "2026-10-25",
+            "luogo": "Palazzetto dello Sport",
+            "convocati": [],
+            "presenze": {}
+        }
+    },
+    "pagamenti": {},
+    "notifiche_documenti": {},
+    "notifiche_pagamenti": {},
+    "notifiche_sportive": {}
+}
